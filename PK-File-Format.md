@@ -11,5 +11,5 @@ The PK file is the model format that Rare Candy uses. It is a compressed file of
 # Model formats
 * GLB (Binary GLTF) - Builtin materials is unsupported. Draco Compression extension supported.
 # Model Configuration
-[Model Configuration](url)
+[Model Configuration](model_configuration)
 
